@@ -1,0 +1,16 @@
+# Tested on Windows 11 / CPython 3.12.10. Keep one OpenCV distribution only.
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+ultralytics==8.4.225
+pyyaml>=6.0
+pyarrow==18.1.0
+pillow>=11
+# CPU wheel used during validation; install the matching CUDA wheel separately if desired.
+torch==2.15.0+cpu
+transformers>=4.46
+openai-whisper>=20240930
+easyocr>=1.7
+librosa>=0.10
+tqdm>=4.66
+pytest>=8
