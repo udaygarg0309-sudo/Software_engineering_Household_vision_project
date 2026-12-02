@@ -15,7 +15,54 @@ The project brings together adapted components and workflows from **EgoAnnotate,
 - **Visual feature extraction:** CLIP-based image embeddings and visual feature extraction in full mode.
 - **Annotated video:** Exports visual overlays containing detections, hand landmarks, and activity predictions.
 - **Structured outputs:** JSON, CSV, and Parquet exports for downstream analysis.
+  
+## CLIP Model Weights – Manual Download
 
+The project uses the pretrained **CLIP ViT-B/32** model for visual feature extraction.
+
+The model checkpoint (`ViT-B-32.pt`, approximately 354 MB) is not included in this repository due to GitHub's individual file-size restrictions. It must be downloaded separately.
+
+### Download
+
+[Download ViT-B-32.pt from Hugging Face](https://huggingface.co/Tevior/KV-Control/resolve/main/clip/ViT-B-32.pt)
+
+### Installation
+
+1. Download `ViT-B-32.pt`.
+2. Create the following directory in the project root:
+
+   ```text
+   weights/clip/
+   ```
+
+3. Place the downloaded checkpoint inside it.
+
+The final directory structure should be:
+
+```text
+Unified_Household_Pipeline/
+└── weights/
+    └── clip/
+        └── ViT-B-32.pt
+```
+
+### Verify the Checkpoint
+
+Run the following PowerShell command:
+
+```powershell
+Get-FileHash "weights/clip/ViT-B-32.pt" -Algorithm SHA256
+```
+
+Expected SHA-256:
+
+```text
+40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af
+```
+
+**Note:** CLIP-based visual feature extraction requires this checkpoint. Without it, CLIP functionality may remain unavailable, although other pipeline components can operate independently.
+
+Only use the checkpoint if its source and integrity have been verified.
 ## System Architecture
 
 The pipeline is organised into modular stages:
