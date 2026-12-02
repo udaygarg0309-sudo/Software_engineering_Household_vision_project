@@ -5,15 +5,12 @@ __pycache__/
 .env.*
 !.env.example
 outputs/
-# Local model caches. Large CLIP weights are downloaded on demand and exceed
-# GitHub's 100 MB per-file limit.
-weights/clip/*.pt
-weights/clip/*.bin
-*.safetensors
-*.onnx
-# Local downloaded model aliases (YOLO-World can be obtained from Ultralytics).
-*.cache
-*.engine
+weights/clip/ViT-B-32.pt
 *.log
-.DS_Store
-Thumbs.db
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+weights/clip/ViT-B-32.pt

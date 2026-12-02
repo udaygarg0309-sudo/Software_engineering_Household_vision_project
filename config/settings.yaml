@@ -1,0 +1,2 @@
+processing: {sample_fps: 5, render: true}
+models: {yolo_weights: ../hoi-recognition-pipeline/yolov8n.pt, device: auto}

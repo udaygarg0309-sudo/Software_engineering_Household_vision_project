@@ -1,0 +1,5 @@
+# COCO default supports person, bottle, cup, bowl, chair, dining table, sink.
+# broom/mop/sponge/cloth/spray/bucket/brush/detergent/dustpan/vacuum require custom weights.
+coco: [person, bottle, cup, bowl, chair, dining table, sink]
+custom_required: [broom, mop, sponge, cleaning_cloth, spray_bottle, bucket, brush, detergent, dustpan, vacuum_cleaner]
+yolo_world_prompts: [person, bottle, cup, bowl, chair, table, sink, countertop, broom, mop, sponge, cleaning cloth, spray bottle, bucket, cleaning brush, detergent bottle, dustpan, vacuum cleaner]

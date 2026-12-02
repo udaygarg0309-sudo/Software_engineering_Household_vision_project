@@ -1,0 +1,7 @@
+touch_px: 20
+near_px: 80
+tracker_iou: 0.35
+ema_alpha: 0.4
+excluded_manipulation_classes: [person, dining table, table, countertop, floor, wall]
+max_manipulation_area_fraction: 0.35
+min_inside_fingertips: 1
